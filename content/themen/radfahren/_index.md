@@ -66,6 +66,9 @@ Fahrradschläuche, gibt es bei OSM.
 [cycle.travel](https://cycle.travel/)
 {.link-extern}
 
+[Biking Network](https://biking.network/gpx/)
+{.link-extern}
+
 [Radrouten](https://cycling.waymarkedtrails.org/#?map=6.0/51.1075/10.9965)
 und [MTB-Routen](https://mtb.waymarkedtrails.org/#?map=8.0/46.5641/8.2389)
 auf WayMarkedTrails
